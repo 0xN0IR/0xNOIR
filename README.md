@@ -1,6 +1,6 @@
 Hi, I’m Gurucharan (0xN0IR).
 
-I’m focused on understanding how systems break — and how to design them better.
+I’m focused on understanding how systems break and how to design them better.
 
 Interests:
 - Linux internals
